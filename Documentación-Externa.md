@@ -17,3 +17,4 @@ Ludwin Ramos Briceño - 2021032537
 ***
 
 **Diagrama de Clases**
+![](https://github.com/VKCB/Proyecto3-datos/blob/main/Diagrama%20de%20Clases/Captura%20de%20Pantalla%202021-11-25%20a%20la(s)%2015.49.58.png)
